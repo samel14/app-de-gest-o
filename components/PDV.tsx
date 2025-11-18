@@ -365,3 +365,4 @@ export const PDV: React.FC<PDVProps> = ({ products, customers, addOrder }) => {
       </div>
     </div>
   );
+};
